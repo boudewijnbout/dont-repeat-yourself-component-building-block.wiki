@@ -6,5 +6,5 @@ Om een idee te krijgen voor het herontwerpen van dit component begon ik met desk
 
 ## MVP
 
-Het `standardSection` component moet aan een aantal eisen voldoen om ervoor te zorgen dat alles goed werkt. Deze eisen zorgen ervoor dat alle belangrijke zaken van mijn component goed op orde zijn. Ik heb ook een definition of done opgesteld met extra eisen voor mijn component.
+Het `standardSection` component moet aan een aantal eisen voldoen om ervoor te zorgen dat alles core principes van het component goed werken. Ik heb ook een definition of done opgesteld met extra eisen voor mijn component.
 
