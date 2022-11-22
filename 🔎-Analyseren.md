@@ -11,3 +11,14 @@ Het `standardSection` component moet aan een aantal eisen voldoen om ervoor te z
 - [x] Uitbreidbaar (aantal links onder titel moet niet gelimiteerd zijn)
 - [x] Toegankelijk (kleur contrast, tabben, a11y) 
 
+## Definition of done
+
+Het `standardSection` component moet naast de MVP ook voldoen aan de eisen van de definition of done. Deze checklist is globaal opgebouwd, zodat deze gebruikt kan worden voor meerdere componenten binnen de CMD Midterm component library.
+
+- [x] Component is responsive
+- [x] Component is abstract (gebruikt props)
+- [x] Component volgt huisstijl
+- [x] Component is getest
+
+## Morphological chart
+
