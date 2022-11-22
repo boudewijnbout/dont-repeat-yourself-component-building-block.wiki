@@ -1,1 +1,1 @@
-.
+Ik begon met de analyse fase door te kijken naar de oude en huidige versie van het component dat ik ga vernieuwen. 
