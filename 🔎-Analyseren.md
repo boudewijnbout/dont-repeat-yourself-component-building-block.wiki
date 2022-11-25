@@ -22,6 +22,9 @@ Het `standardSection` component moet naast de MVP ook voldoen aan de eisen van d
 
 ## Morphological chart
 
+Om op ideeën te komen voor het herontwerpen van mijn component heb ik gebruik gemaakt van een morphological chart. Ik heb hierbij alles opgedeeld in één tot vier kolommen en vervolgens ben ik gaan experimenteren met: lay-out, kleur, interactie en dropdown.
+
 <img width="700" alt="Scherm­afbeelding 2022-11-25 om 11 10 06" src="https://user-images.githubusercontent.com/45170095/203957994-03d19913-d708-4716-8d72-e7d9a3ae0eb6.png">
+
 
 
