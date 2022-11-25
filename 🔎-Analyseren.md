@@ -22,5 +22,6 @@ Het `standardSection` component moet naast de MVP ook voldoen aan de eisen van d
 
 ## Morphological chart
 
-<img width="432" alt="Scherm­afbeelding 2022-11-25 om 11 08 41" src="https://user-images.githubusercontent.com/45170095/203957739-0c6d8cb7-bb3b-400d-9fa7-e9f0982c5249.png">
+<img width="700" alt="Scherm­afbeelding 2022-11-25 om 11 10 06" src="https://user-images.githubusercontent.com/45170095/203957994-03d19913-d708-4716-8d72-e7d9a3ae0eb6.png">
+
 
