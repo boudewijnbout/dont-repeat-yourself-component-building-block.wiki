@@ -1,5 +1,6 @@
 Nadat ik de opdracht had geanalyseerd ben ik verder gegaan naar de ontwerp fase. 
 
+## Analoge schetsen
 <img width="800" alt="Scherm­afbeelding 2022-11-25 om 12 21 56" src="https://user-images.githubusercontent.com/45170095/203975042-35fc0753-11cb-447e-ac67-e343046e956d.png">
 
 <img width="800" alt="Scherm­afbeelding 2022-11-25 om 12 32 05" src="https://user-images.githubusercontent.com/45170095/203976691-46330b6c-536b-48ef-94ba-c02159e2aac2.png">
@@ -18,3 +19,15 @@ Nadat ik de opdracht had geanalyseerd ben ik verder gegaan naar de ontwerp fase.
 
 <img width="800" alt="Scherm­afbeelding 2022-11-25 om 13 09 48" src="https://user-images.githubusercontent.com/45170095/203983159-e9384d10-6d0d-4b1b-b481-c9939946f76d.png">
 
+### Atomic design schets
+<img width="800" alt="Scherm­afbeelding 2022-11-28 om 13 15 24" src="https://user-images.githubusercontent.com/45170095/204275484-2eda709c-bbbf-4681-b9f4-3b47e91ee38f.png">
+
+## Digitale schetsen
+
+<img width="800" alt="Scherm­afbeelding 2022-11-28 om 13 16 41" src="https://user-images.githubusercontent.com/45170095/204275750-1a944322-de8c-4fcf-a9f7-2e44ce95fb72.png">
+
+<img width="800" alt="Scherm­afbeelding 2022-11-28 om 13 17 28" src="https://user-images.githubusercontent.com/45170095/204275876-3415824e-a9e6-41cb-ba51-6aa3cf3bb9f9.png">
+
+<img width="800" alt="Scherm­afbeelding 2022-11-28 om 13 19 21" src="https://user-images.githubusercontent.com/45170095/204276244-332e089e-f42c-466b-9b40-175d6d004018.png">
+
+<img width="800" alt="Scherm­afbeelding 2022-11-28 om 13 20 55" src="https://user-images.githubusercontent.com/45170095/204276500-583d16b4-c795-4430-a0f7-2ad5a948628f.png">
