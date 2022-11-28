@@ -22,6 +22,9 @@ Nadat ik de opdracht had geanalyseerd ben ik verder gegaan naar de ontwerp fase.
 ### Atomic design schets
 <img width="800" alt="Scherm­afbeelding 2022-11-28 om 13 15 24" src="https://user-images.githubusercontent.com/45170095/204275484-2eda709c-bbbf-4681-b9f4-3b47e91ee38f.png">
 
+## Ontwerp keuze
+Ik heb uiteindelijk gekozen om versie 9 van mijn schetsen verder te ontwikkelen. Ik heb voor deze schets gekozen, omdat ik met deze variant de content op de website goed gestructureerd kan houden en ik met deze versie ook interactie kan toevoegen voor de eindgebruiker.
+
 ## Digitale schetsen
 
 <img width="800" alt="Scherm­afbeelding 2022-11-28 om 13 16 41" src="https://user-images.githubusercontent.com/45170095/204275750-1a944322-de8c-4fcf-a9f7-2e44ce95fb72.png">
