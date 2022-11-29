@@ -23,7 +23,7 @@ Nadat ik de opdracht had geanalyseerd ben ik verder gegaan naar de ontwerp fase.
 <img width="800" alt="Scherm­afbeelding 2022-11-28 om 13 15 24" src="https://user-images.githubusercontent.com/45170095/204275484-2eda709c-bbbf-4681-b9f4-3b47e91ee38f.png">
 
 ## Ontwerp keuze
-Ik heb uiteindelijk gekozen om versie 9 van mijn variaties verder te ontwikkelen. Ik heb voor deze schets gekozen, omdat ik met deze variant de content op de website goed gestructureerd kan houden en ik met deze versie ook interactie kan toevoegen voor de eindgebruiker.
+Ik heb uiteindelijk gekozen om versie 9 van mijn variaties verder te ontwikkelen. Ik heb voor deze schets gekozen, omdat ik met deze variant de content op de website goed gestructureerd kan houden en ik met deze versie ook interactie kan toevoegen voor de eindgebruiker. Beide waren in de vorige sprint eisen van mijn opdrachtgever.
 
 ## Digitale schetsen
 
