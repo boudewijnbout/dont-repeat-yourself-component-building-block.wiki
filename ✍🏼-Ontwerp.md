@@ -34,3 +34,10 @@ Ik heb uiteindelijk gekozen om versie 9 van mijn variaties verder te ontwikkelen
 <img width="800" alt="Scherm­afbeelding 2022-11-28 om 13 19 21" src="https://user-images.githubusercontent.com/45170095/204276244-332e089e-f42c-466b-9b40-175d6d004018.png">
 
 <img width="800" alt="Scherm­afbeelding 2022-11-28 om 13 20 55" src="https://user-images.githubusercontent.com/45170095/204276500-583d16b4-c795-4430-a0f7-2ad5a948628f.png">
+
+## Breakpoint schetsen
+
+<img width="385" alt="Scherm­afbeelding 2022-11-29 om 13 22 32" src="https://user-images.githubusercontent.com/45170095/204528039-598d4397-74c9-4414-9e0b-317217ec8449.png">
+
+<img width="385" alt="Scherm­afbeelding 2022-11-29 om 13 23 23" src="https://user-images.githubusercontent.com/45170095/204528201-820ceef9-72cd-45f5-9770-a84533c37220.png">
+
