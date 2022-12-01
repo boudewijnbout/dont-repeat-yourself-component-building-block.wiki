@@ -1,4 +1,4 @@
-Het integreren van mijn component binnen in de [CMD Midterm component library](https://www.npmjs.com/package/cmd-midterm-components)was best een lang en ingewikkeld proces, waarbij een aantal stappen doorlopen moesten worden. Allereerst moest ik mijn component naar GitHub pushen en een pull-request openen, zodat mijn medestudenten mij hierop feedback konden geven. Als ik eenmaal feedback had ontvangen en had verwerkt kon ik mijn code mergen in de main branch en kon onze npm package vanaf onze gezamelijke GitHub repository worden gepubliceerd.
+Het integreren van mijn component binnen in de [CMD Midterm component library](https://www.npmjs.com/package/cmd-midterm-components) was best een lang en ingewikkeld proces, waarbij een aantal stappen doorlopen moesten worden. Allereerst moest ik mijn component naar GitHub pushen en een pull-request openen, zodat mijn medestudenten mij hierop feedback konden geven. Als ik eenmaal feedback had ontvangen en had verwerkt kon ik mijn code mergen in de main branch en kon onze npm package vanaf onze gezamelijke GitHub repository worden gepubliceerd.
 
 ## Nadelen
 
