@@ -2,7 +2,7 @@ Voor het testen van mijn component heb ik een aantal manieren gebruikt. Deze man
 
 ## Keyboard test
 
-De keyboard test heb ik uitgevoerd op mijn component door met mijn `Tab` toets te gebruiken om alle interactieve elementen te selecteren en door mijn component heen te navigeren. Ik heb gelukkig toegankelijkheid over dit hele project in mijn achterhoofd gehouden, dus deze test was geen probleem en kon ik moeiteloos afsluiten met een positief resultaat.
+De keyboard test heb ik uitgevoerd op mijn component door met de `Tab` toets alle interactieve elementen te selecteren en door mijn component heen te navigeren. Ik heb gelukkig toegankelijkheid over dit hele project in mijn achterhoofd gehouden, dus deze test was geen probleem en kon ik moeiteloos afsluiten met een positief resultaat.
 
 ## Echte mensen
 
